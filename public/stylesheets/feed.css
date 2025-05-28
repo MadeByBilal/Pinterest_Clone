@@ -1,0 +1,114 @@
+* {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif UI;
+}
+.flex_nav {
+  position: sticky;
+  top: 0;
+  background-color: white; /* or your navbar bg color */
+  z-index: 1000;
+  height: 71px;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+.flex_nav.scrolled {
+  padding: 10px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff; /* a slightly transparent white */
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo image and text */
+}
+
+.img1 {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.logo {
+  transform: translateX(-36px);
+  color: crimson;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: bolder;
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    Helvetica, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo,
+    "ＭＳ Ｐゴシック", Arial, sans-serif;
+}
+
+.flex_nav a {
+  margin-left: 25px;
+  text-decoration: none;
+
+  font-weight: 500;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.login {
+  color: white;
+  background-color: #e60023; /* Pinterest red */
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.login:hover {
+  background-color: rgb(202, 19, 55); /* Darker red on hover */
+}
+.signup {
+  color: rgb(0, 0, 0);
+  background-color: rgb(219, 219, 219); /* Pinterest red */
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  transform: translateX(-30);
+}
+
+.signup:hover {
+  background-color: #bebebe; /* Darker red on hover */
+}
+.feed {
+  column-count: 4; /* You can change this based on screen size */
+  column-gap: 16px;
+  padding: 20px;
+  margin-top: 100px;
+}
+
+.feed img {
+  width: 100%;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  display: block;
+  break-inside: avoid; /* Prevents image break between columns */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.feed img:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+}

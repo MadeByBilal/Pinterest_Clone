@@ -1,0 +1,207 @@
+* {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif UI;
+}
+.flex_nav {
+  position: sticky;
+  top: 0;
+  background-color: white; /* or your navbar bg color */
+  z-index: 1000;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+.flex_nav.scrolled {
+  padding: 10px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffffee; /* a slightly transparent white */
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between logo image and text */
+}
+
+.img1 {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: crimson;
+  transform: translateX(-10px);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    Helvetica, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo,
+    "ＭＳ Ｐゴシック", Arial, sans-serif;
+}
+
+.flex_nav a {
+  margin-left: 25px;
+  text-decoration: none;
+
+  font-weight: 500;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.login {
+  color: white;
+  background-color: #e60023; /* Pinterest red */
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.login:hover {
+  background-color: rgb(202, 19, 55); /* Darker red on hover */
+}
+.signup {
+  color: rgb(0, 0, 0);
+  background-color: rgb(219, 219, 219); /* Pinterest red */
+  padding: 15px 20px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Segoe UI", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  transform: translateX(-30);
+}
+
+.signup:hover {
+  background-color: #bebebe; /* Darker red on hover */
+}
+.text {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    Helvetica, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo,
+    "ＭＳ Ｐゴシック", Arial, sans-serif;
+  text-align: center;
+  margin-top: 90px;
+  margin-bottom: 80px;
+  font-size: 60px;
+  color: #211922;
+  font-weight: 600;
+}
+.images {
+  column-count: 4; /* number of columns */
+  column-gap: 16px;
+  padding: 20px;
+}
+.images img {
+  opacity: 0;
+  filter: blur(5px);
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out,
+    filter 0.6s ease-out;
+  width: 100%;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  break-inside: avoid; /* avoid image break in column */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.images img.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+/* White fade effect with blur at the bottom */
+.images img::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%; /* Adjust this for the amount of fade */
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.8), transparent);
+  border-radius: 0 0 16px 16px; /* Optional: to match the image corners */
+}
+
+.images img:hover {
+  transform: scale(1.05) translateY(-5px);
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transform: scale(1.03);
+}
+
+/* Responsive Layout */
+@media (max-width: 1200px) {
+  .images {
+    column-count: 3;
+  }
+}
+@media (max-width: 800px) {
+  .images {
+    column-count: 2;
+  }
+}
+@media (max-width: 500px) {
+  .images {
+    column-count: 1;
+  }
+}
+.text2 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    Helvetica, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo,
+    "ＭＳ Ｐゴシック", Arial, sans-serif;
+  font-weight: 600;
+  color: #407a57;
+}
+.feed_button {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  background-color: crimson;
+  border-radius: 20px;
+  padding: 15px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen-Sans, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    Helvetica, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo,
+    "ＭＳ Ｐゴシック", Arial, sans-serif;
+
+  transition: background-color 0.3s ease;
+}
+.feed_button:hover {
+  background-color: rgb(194, 14, 50);
+}
+.center {
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.end {
+  color: #211922;
+  font-size: 50px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+a {
+  color: #211922;
+}

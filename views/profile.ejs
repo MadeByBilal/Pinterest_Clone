@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/stylesheets/profile.css" />
+    <title>Profile</title>
+  </head>
+  <body>
+    <div class="profile-page">
+      <form
+        hidden
+        id="uploadform"
+        action="/upload"
+        method="post"
+        enctype="multipart/form-data"
+      >
+        <input type="file" name="image" />
+      </form>
+
+      <div class="profile-header">
+        <div class="profile-pic-wrapper">
+          <img
+            src="/images/uploads/<%= finduser.images %>"
+            alt="Profile Picture"
+            class="profile-pic"
+          />
+          <span class="icon" id="iconsubmit">
+            <i class="ri-pencil-fill"></i>
+          </span>
+        </div>
+
+        <div class="profile-info">
+          <h2 class="username"><%= finduser.username %></h2>
+
+          <p class="bio">
+            @<%= finduser.fullName.toUpperCase() %> | | 16 y/o coder 🚀
+          </p>
+          <div class="stats">
+            <span><strong>120</strong> Pins</span>
+            <span><strong>300</strong> Followers</span>
+            <span><strong>180</strong> Following</span>
+          </div>
+          <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+      </div>
+
+      <!-- Form Container for file upload -->
+      <div class="form-container">
+        <form action="/upload-2" method="post" enctype="multipart/form-data">
+          <input type="text" name="filecaption" placeholder="Enter a caption" />
+
+          <!-- File input -->
+          <label for="file-upload" class="file-upload-btn">Choose File</label>
+          <input
+            type="file"
+            name="file"
+            id="file-upload"
+            style="display: none"
+          />
+          <div class="file-name" id="file-name">No file selected</div>
+
+          <button type="submit">Upload</button>
+        </form>
+      </div>
+
+      <!-- Feed for user posts -->
+      <div class="feed">
+        <div class="myposts">
+          <% finduser.posts.forEach(function(post) { %>
+          <div class="uploadimges">
+            <img
+              src="/images/uploads/<%= post.image %>"
+              alt="<%= post.imgText %>"
+            />
+            <div class="caption"><%= post.imgText %></div>
+          </div>
+          <% }) %>
+        </div>
+      </div>
+    </div>
+    <script>
+      document
+        .querySelector("#iconsubmit")
+        .addEventListener("click", function () {
+          document.querySelector("#uploadform input").click();
+        });
+
+      document
+        .querySelector("#uploadform input")
+        .addEventListener("change", function () {
+          document.querySelector("#uploadform").submit();
+        });
+    </script>
+    <script>
+      document
+        .getElementById("file-upload")
+        .addEventListener("change", function () {
+          const filename = this.files[0]
+            ? this.files[0].name
+            : "No file selected";
+          document.getElementById("file-name").textContent = filename;
+        });
+    </script>
+  </body>
+</html>

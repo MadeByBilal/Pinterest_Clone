@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/login.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <!--pinterest logo-->
+        <img
+          src="https://i.pinimg.com/originals/d3/d1/75/d3d175e560ae133f1ed5cd4ec173751a.png"
+          alt="pin logo"
+          class="img1"
+        />
+        <p class="header">Login to see more!</p>
+        <% if (error.length > 0) { %>
+        <p class="error"><%= error %></p>
+        <% } %>
+        <form action="/login" method="post">
+          <input
+            type="text"
+            name="email"
+            placeholder="Email"
+            class="detail"
+          /><br />
+
+          <input
+            type="text"
+            name="username"
+            placeholder="user name"
+            class="detail"
+          /><br />
+          <input
+            type="text"
+            name="password"
+            placeholder="Password"
+            class="detail"
+          />
+          <button type="submit" class="btn int">Login Account</button>
+        </form>
+
+        <h4>Forgot your password?</h4>
+        <hr />
+        <br /><br />
+        <a id="login" href="/register">Not on Pinterest yet? Register </a>
+      </div>
+    </div>
+  </body>
+</html>

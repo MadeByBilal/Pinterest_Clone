@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/stylesheets/feed.css" />
+    <title>Feed</title>
+  </head>
+  <body>
+    <div class="flex_nav">
+      <div class="flex">
+        <img
+          src="https://i.pinimg.com/originals/d3/d1/75/d3d175e560ae133f1ed5cd4ec173751a.png"
+          alt="logo"
+          class="img1"
+        />
+        <a class="logo" href="/home">Pinterest</a>
+      </div>
+      <div>
+        <a href="">About</a>
+        <a href="">Business</a>
+        <a href="">Blog</a>
+        <a class="login" href="/login">Log in</a>
+        <a class="signup" href="/register">Sign up</a>
+      </div>
+    </div>
+
+    <div class="feed">
+      <img
+        src="https://imgs.search.brave.com/s7BDf4JPIV4w-cm6cjK829RbaH0-JPCVxhZBp0EicnI/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYnJv/b2RpbmctZmlndXJl/LXdpdGgtZ3VuLW91/dHNpZGUtc2hlbGJ5/LWVzdGFibGlzaG1l/bnQtMDQ2YWw0NjRz/bmFqMGVtMy5qcGc"
+        alt="nothing"
+      />
+      <img
+        src="https://imgs.search.brave.com/csSqvG7g7BjAFZ9HZe1E4jJhY3UTeKH8G7m-GQj1bJY/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvc2ln/bWEtbWFsZS1teXN0/aXF1ZS12d3NwODd0/MDB6OWN3NGg4Lmpw/Zw"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/pxTZxPz3evQ43JJzOdFSkcgOjVXJANCdCC8bvfyFH-I/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvaW50/ZW5zZS1zaWdtYS1t/YWxlLXBvcnRyYWl0/LWpwZy14OTh2NDk5/a3l4ZTB2am5oLmpw/Zw"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/QhTRU5IuyPJAp53QNqNRG67bHzen3ivwznYvJK0da4o/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvODQw/NjIxNC5qcGc"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/uoYXMnx_2DV1Ve6jd0QnQ6P93Q4DbXjQlrfR_yJM-xY/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pLmlt/Z2ZsaXAuY29tLzcz/dTlpdi5qcGc"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/DMmg0PSlvB8JIywz7T4ygyP06ElgvU5u3Qz0uQI1Yb4/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvY29u/ZmlkZW50LW1hbmlu/LXR1eGVkby1zbWls/aW5nLTU0OTFpdGZz/Zm9keXZuaTAuanBn"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/qzQwGBTzrLutDex8f5sgzeHMulpuJn8VbwinVgt0WNw/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvY29u/dGVtcGxhdGl2ZS1t/YW4tc21va2luZy0w/dHllaTZ5bncyNjd4/bW9hLmpwZw"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/c9uqE6elq1aXaRrRgKomEqiZ8dy8PLXi8a079LyOYzo/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvZmVhdHVy/ZWQvc2lnbWEtbWFs/ZS1iODZweTNwb3Fi/c2l1Mmh3LmpwZw"
+        alt=""
+      />
+      <img
+        src="https://imgs.search.brave.com/A1blOTnVKqgmPVuXGADNGyKCMzNO_s7pDYPyyNuG06o/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93MC5w/ZWFrcHguY29tL3dh/bGxwYXBlci8xNTgv/ODQzL0hELXdhbGxw/YXBlci1zaWdtYS1t/YWxlLmpwZw"
+        alt=""
+      />
+    </div>
+    <script>
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".flex_nav");
+        if (window.scrollY > 50) {
+          // 50px is the scroll threshold
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>
